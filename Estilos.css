@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+.caja1{
+    background-color: darkblue;
+    color: aquamarine;
+    height:100px;
+    width:200px;
+    padding: 10px;
+    text-align: center;
+    border: 5px solid brown;
+    margin: 20px;
+
+}
+.caja2{
+    background-color: blueviolet;
+    color: rgb(20, 220, 70);
+    height: 200px;
+    width: 100px;
+    padding: 20px;
+    text-align: right;
+    border: 10px dotted red;
+    margin: 15px;
+}
+.caja3{
+    background-color: burlywood;
+    color: chocolate;
+    height: 100px;
+    width: 200px;
+    padding: 10px;
+    text-align: center;
+    border: 5px dotted red;
+    margin: 20px;
+}
